@@ -1,0 +1,493 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Group 5 DSA Academy | Learn DSA</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="app">
+
+<!-- SIDEBAR -->
+<aside class="sidebar" id="sidebar">
+
+    <div class="brand">
+        <i class="fas fa-code"></i> GROUP 5
+        <span>DSA Academy</span>
+    </div>
+
+    <p class="menu-label">MAIN MENU</p>
+
+    <a href="#" class="nav-link active" data-page="dashboard">
+        <i class="fas fa-house"></i> Dashboard
+    </a>
+
+    <a href="#" class="nav-link" data-page="structures">
+        <i class="fas fa-layer-group"></i> Data Structures
+    </a>
+
+    <a href="#" class="nav-link" data-page="algorithms">
+        <i class="fas fa-code-branch"></i> Algorithms
+    </a>
+
+    <p class="menu-label">PRACTICE</p>
+
+    <a href="#" class="nav-link" data-page="sorting">
+        <i class="fas fa-chart-column"></i> Sorting Visualizer
+    </a>
+
+    <a href="#" class="nav-link" data-page="searching">
+        <i class="fas fa-magnifying-glass"></i> Searching Visualizer
+    </a>
+
+</aside>
+
+<main class="main">
+
+<!-- TOPBAR -->
+<header class="topbar">
+    <div>
+        GROUP 5 DSA Academy /
+        <b id="pageName">Dashboard</b>
+    </div>
+
+    <div class="online">
+        <i class="fas fa-circle"></i> Learning Mode
+    </div>
+</header>
+
+<!-- DASHBOARD -->
+<section class="page active" id="dashboard">
+
+    <div class="hero">
+        <small>WELCOME TO GROUP 5 DSA ACADEMY</small>
+
+        <h1>
+            Learn. Practice.
+            <span>Master DSA with Group 5.</span>
+        </h1>
+
+        <p>
+            Learn Data Structures and Algorithms through interactive
+            lessons, visual demonstrations, and real-time code execution.
+        </p>
+
+        <button class="primary-btn" data-go="sorting">
+            Explore Visualizer
+            <i class="fas fa-arrow-right"></i>
+        </button>
+    </div>
+
+    <h2 class="section-title">Learning Overview</h2>
+
+    <div class="stats">
+
+        <div class="stat-card">
+            <i class="fas fa-layer-group"></i>
+            <h2>8+</h2>
+            <p>Data Structures</p>
+        </div>
+
+        <div class="stat-card">
+            <i class="fas fa-code-branch"></i>
+            <h2>6+</h2>
+            <p>Algorithms</p>
+        </div>
+
+        <div class="stat-card">
+            <i class="fas fa-play-circle"></i>
+            <h2>2</h2>
+            <p>Interactive Visualizers</p>
+        </div>
+
+    </div>
+
+    <h2 class="section-title">Start Learning</h2>
+
+    <div class="cards">
+
+        <article class="topic-card">
+            <h3>Data Structures</h3>
+            <p>
+                Explore arrays, linked lists, stacks, queues,
+                trees, and graphs.
+            </p>
+            <button class="action-btn" data-go="structures">
+                Explore
+            </button>
+        </article>
+
+        <article class="topic-card">
+            <h3>Algorithms</h3>
+            <p>
+                Understand sorting, searching,
+                and algorithmic techniques.
+            </p>
+            <button class="action-btn" data-go="algorithms">
+                Explore
+            </button>
+        </article>
+
+        <article class="topic-card">
+            <h3>Sorting Visualizer</h3>
+            <p>
+                Watch the array move while the corresponding
+                source code is displayed.
+            </p>
+            <button class="action-btn" data-go="sorting">
+                Start
+            </button>
+        </article>
+
+    </div>
+</section>
+
+<!-- DATA STRUCTURES -->
+<section class="page" id="structures">
+
+    <div class="page-heading">
+        <h1>Data Structures</h1>
+        <p>
+            Learn how data is organized, stored, and accessed.
+            Click a card to see an example.
+        </p>
+    </div>
+
+    <div class="cards">
+
+        <article class="topic-card structure-card" onclick="showExample('Array')">
+            <h3>Array</h3>
+            <p>A collection of elements stored in indexed positions. Access: O(1).</p>
+            <span class="click-hint">Click to view example →</span>
+        </article>
+
+        <article class="topic-card structure-card" onclick="showExample('Linked List')">
+            <h3>Linked List</h3>
+            <p>Elements called nodes are connected through links. Access: O(n).</p>
+            <span class="click-hint">Click to view example →</span>
+        </article>
+
+        <article class="topic-card structure-card" onclick="showExample('Stack')">
+            <h3>Stack</h3>
+            <p>Follows Last In, First Out (LIFO). Push and Pop: O(1).</p>
+            <span class="click-hint">Click to view example →</span>
+        </article>
+
+        <article class="topic-card structure-card" onclick="showExample('Queue')">
+            <h3>Queue</h3>
+            <p>Follows First In, First Out (FIFO). Enqueue and Dequeue: O(1).</p>
+            <span class="click-hint">Click to view example →</span>
+        </article>
+
+        <article class="topic-card structure-card" onclick="showExample('Tree')">
+            <h3>Tree</h3>
+            <p>A hierarchical structure made up of parent and child nodes.</p>
+            <span class="click-hint">Click to view example →</span>
+        </article>
+
+        <article class="topic-card structure-card" onclick="showExample('Graph')">
+            <h3>Graph</h3>
+            <p>A collection of vertices connected by edges.</p>
+            <span class="click-hint">Click to view example →</span>
+        </article>
+
+        <article class="topic-card structure-card" onclick="showExample('Hash Table')">
+            <h3>Hash Table</h3>
+            <p>Stores key-value pairs using a hash function.</p>
+            <span class="click-hint">Click to view example →</span>
+        </article>
+
+        <article class="topic-card structure-card" onclick="showExample('Heap')">
+            <h3>Heap</h3>
+            <p>A tree-based structure that maintains a priority ordering.</p>
+            <span class="click-hint">Click to view example →</span>
+        </article>
+
+    </div>
+</section>
+
+<!-- ALGORITHMS -->
+<section class="page" id="algorithms">
+
+    <div class="page-heading">
+        <h1>Algorithms</h1>
+        <p>Explore common algorithms and their time complexity.</p>
+    </div>
+
+    <div class="cards">
+
+        <article class="topic-card">
+            <h3>Bubble Sort</h3>
+            <p>
+                Compares adjacent values and swaps them when
+                they are in the wrong order. O(n²).
+            </p>
+        </article>
+
+        <article class="topic-card">
+            <h3>Selection Sort</h3>
+            <p>
+                Finds the smallest value and places it
+                in the correct position. O(n²).
+            </p>
+        </article>
+
+        <article class="topic-card">
+            <h3>Insertion Sort</h3>
+            <p>
+                Inserts each element into its correct position. O(n²).
+            </p>
+        </article>
+
+        <article class="topic-card">
+            <h3>Merge Sort</h3>
+            <p>
+                Divides an array into smaller parts and
+                merges sorted results. O(n log n).
+            </p>
+        </article>
+
+        <article class="topic-card">
+            <h3>Linear Search</h3>
+            <p>Checks elements one by one. O(n).</p>
+        </article>
+
+        <article class="topic-card">
+            <h3>Binary Search</h3>
+            <p>
+                Searches a sorted array by repeatedly
+                dividing the range. O(log n).
+            </p>
+        </article>
+
+    </div>
+</section>
+
+<!-- SORTING VISUALIZER -->
+<section class="page" id="sorting">
+
+    <div class="page-heading">
+        <h1>Sorting Visualizer</h1>
+        <p>
+            Watch the sorting process and follow
+            the JavaScript code in real time.
+        </p>
+    </div>
+
+    <div class="panel">
+
+        <div class="controls">
+
+            <label class="control">
+                Sorting Algorithm
+
+                <select id="sortAlgorithm">
+                    <option value="bubble">Bubble Sort</option>
+                    <option value="selection">Selection Sort</option>
+                    <option value="insertion">Insertion Sort</option>
+                </select>
+            </label>
+
+            <label class="control">
+                Array Size:
+                <span id="sizeValue">20</span>
+
+                <input
+                    type="range"
+                    id="arraySize"
+                    min="5"
+                    max="35"
+                    value="20"
+                >
+            </label>
+
+            <label class="control">
+                Speed
+
+                <input
+                    type="range"
+                    id="sortSpeed"
+                    min="10"
+                    max="500"
+                    value="120"
+                >
+            </label>
+
+        </div>
+
+        <div class="button-row">
+
+            <button class="action-btn" id="startSort">
+                <i class="fas fa-play"></i> Start Sorting
+            </button>
+
+            <button class="action-btn gray" id="generateArray">
+                <i class="fas fa-rotate"></i> Generate Array
+            </button>
+
+        </div>
+
+        <div class="sorting-layout">
+
+            <div class="visual-panel">
+
+                <div class="panel-heading">
+                    <h3>
+                        <i class="fas fa-chart-column"></i>
+                        Array Visualization
+                    </h3>
+
+                    <span>LIVE ANIMATION</span>
+                </div>
+
+                <div id="sortBars"></div>
+
+                <div class="legend">
+                    <span><i class="dot purple"></i> Unsorted</span>
+                    <span><i class="dot orange"></i> Comparing</span>
+                    <span><i class="dot green"></i> Sorted</span>
+                </div>
+
+                <p class="status" id="sortStatus">
+                    Ready to sort.
+                </p>
+
+            </div>
+
+            <div class="code-panel">
+
+                <div class="panel-heading">
+                    <h3>
+                        <i class="fas fa-code"></i>
+                        JavaScript Code
+                    </h3>
+
+                    <span>LIVE CODE</span>
+                </div>
+
+                <p class="code-description" id="codeDescription">
+                    Select an algorithm to view its code.
+                </p>
+
+                <pre class="code-display" id="sortingCode"></pre>
+
+                <div class="code-step">
+                    <small>
+                        <i class="fas fa-terminal"></i>
+                        CURRENT OPERATION
+                    </small>
+
+                    <p id="codeStep">
+                        Waiting for sorting...
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- SEARCHING VISUALIZER -->
+<section class="page" id="searching">
+
+    <div class="page-heading">
+        <h1>Searching Visualizer</h1>
+        <p>
+            See how Linear Search and Binary Search
+            find a target value.
+        </p>
+    </div>
+
+    <div class="panel">
+
+        <div class="controls">
+
+            <label class="control">
+                Search Algorithm
+
+                <select id="searchAlgorithm">
+                    <option value="linear">Linear Search</option>
+                    <option value="binary">Binary Search</option>
+                </select>
+            </label>
+
+            <label class="control">
+                Target Number
+
+                <input
+                    type="number"
+                    id="searchTarget"
+                    value="25"
+                >
+            </label>
+
+        </div>
+
+        <div class="button-row">
+
+            <button class="action-btn" id="startSearch">
+                Start Searching
+            </button>
+
+            <button class="action-btn gray" id="newSearchArray">
+                Reset Array
+            </button>
+
+        </div>
+
+        <div class="search-array" id="searchArray"></div>
+
+        <p class="status" id="searchStatus">
+            Ready to search.
+        </p>
+
+    </div>
+</section>
+
+</main>
+</div>
+
+<!-- DATA STRUCTURE EXAMPLE POPUP -->
+<div id="exampleModal" class="example-modal">
+
+    <div class="example-content">
+
+        <button
+            class="close-example"
+            onclick="closeExample()"
+            aria-label="Close"
+        >
+            &times;
+        </button>
+
+        <h2 id="exampleTitle">Example</h2>
+
+        <p id="exampleDescription"></p>
+
+        <h3>JavaScript Code</h3>
+
+        <pre><code id="exampleCode"></code></pre>
+
+        <h3>Sample Output</h3>
+
+        <div id="exampleOutput" class="example-output"></div>
+
+        <button class="close-btn" onclick="closeExample()">
+            Close Example
+        </button>
+
+    </div>
+</div>
+
+<!-- JAVASCRIPT -->
+<script src="script.js"></script>
+
+</body>
+</html>
